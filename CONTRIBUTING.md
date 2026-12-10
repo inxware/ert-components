@@ -157,10 +157,10 @@ Contributors are recognised through:
 
 ## Legal
 
-By contributing, you agree that:
-- Your contributions will be licensed under LGPLv3.
+Before we can merge your first pull request, you must accept the [inx Contributor Licence Agreement](CLA.md) by posting the comment it gives on your pull request. In summary:
+- You keep the copyright in your contributions.
+- inx may distribute them under LGPLv3 and under its commercial licences.
 - You have the right to contribute the code.
-- Your contributions may be used commercially under the inxware license.
 
 ## Attribution
 
