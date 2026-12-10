@@ -14,6 +14,8 @@ This agreement is between you and **inx limited**, a company registered in Engla
 
 You grant inx a perpetual, worldwide, non-exclusive, royalty-free and irrevocable licence to use, copy, modify, adapt, translate, combine with other works, distribute and communicate to the public your Contributions and any works derived from them. inx may sublicense any of these rights, through any number of tiers, on any terms it chooses, including the GNU Lesser General Public License version 3 and inx's proprietary and commercial licences.
 
+In return, if inx merges a Contribution into the main branch of eRT Components, inx will keep that Contribution available under the GNU Lesser General Public License version 3 in the public history of the eRT Components repository, or of any public repository that replaces it. This commitment applies to the Contribution as merged, including any changes agreed during review before merging. Later changes may modify, replace or remove it, so the commitment covers only the merged version as it stands in that history, not any later release.
+
 ## 3. Patent licence
 
 You grant inx, and everyone who receives the Project from inx or from its licensees, a perpetual, worldwide, non-exclusive, royalty-free and irrevocable licence to make, have made, use, sell, offer for sale, import and otherwise transfer your Contributions and the Project. This licence covers every patent claim you can license that your Contribution necessarily infringes, on its own or combined with the Project as it stood when you submitted it. If anyone starts patent litigation claiming that your Contribution, or the Project combined with it, infringes a patent, the licence this section gives that person for that Contribution ends on the date the litigation starts.
